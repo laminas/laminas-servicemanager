@@ -54,7 +54,6 @@ trait CommonPluginManagerTrait
 
     /**
      * @return list<array{string,string}>
-     * @psalm-suppress PossiblyUnusedMethod
      */
     public static function aliasProvider(): array
     {
