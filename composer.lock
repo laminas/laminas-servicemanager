@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "4b1430aa997fc02554a575ea98547c1e",
+    "content-hash": "4b3c3518938c69e286d11c7029fd8151",
     "packages": [
         {
             "name": "brick/varexporter",
@@ -1130,16 +1130,16 @@
         },
         {
             "name": "boundwize/structarmed",
-            "version": "0.23.5",
+            "version": "0.24.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/boundwize/structarmed.git",
-                "reference": "ce27ba0f9a15b2b73cc240ca9fa4447dbef7072e"
+                "reference": "fee44d169e878988a9224bd806e18b81e9c15412"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/ce27ba0f9a15b2b73cc240ca9fa4447dbef7072e",
-                "reference": "ce27ba0f9a15b2b73cc240ca9fa4447dbef7072e",
+                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/fee44d169e878988a9224bd806e18b81e9c15412",
+                "reference": "fee44d169e878988a9224bd806e18b81e9c15412",
                 "shasum": ""
             },
             "require": {
@@ -1203,16 +1203,20 @@
             ],
             "support": {
                 "issues": "https://github.com/boundwize/structarmed/issues",
-                "source": "https://github.com/boundwize/structarmed/tree/0.23.5"
+                "source": "https://github.com/boundwize/structarmed/tree/0.24.0"
             },
             "funding": [
                 {
                     "url": "https://github.com/samsonasik",
                     "type": "github"
+                },
+                {
+                    "url": "https://www.patreon.com/samsonasik",
+                    "type": "patreon"
                 }
             ],
-            "time": "2026-12-12T18:01:59+00:00",
-            "published-time": "2026-12-12T18:02:20+00:00"
+            "time": "2026-12-19T04:41:12+00:00",
+            "published-time": "2026-12-19T04:41:40+00:00"
         },
         {
             "name": "carthage-software/mago",
